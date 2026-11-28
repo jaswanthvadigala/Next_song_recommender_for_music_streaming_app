@@ -69,43 +69,6 @@ The recommendation model was developed in a Jupyter notebook (TF-IDF vectorizati
 
 ---
 
-## 📸 Screenshots
-
-<!-- ### ADD SCREENSHOT HERE: screenshots/landing.png (landing page with the random songs grid) ### -->
-<img width="1510" height="862" alt="image" src="https://github.com/user-attachments/assets/eeb0cc14-ff4c-443a-b8f6-2f1767bb6d5f" />
-
-**Landing page**
-
-<img src="screenshots/landing.png" alt="Landing page" width="90%">
-
-<!-- ### ADD SCREENSHOT HERE: screenshots/dropdown.png (the song dropdown opened) ### -->
-<img width="1509" height="863" alt="image" src="https://github.com/user-attachments/assets/f5af3555-51d5-4fae-a97e-f86e9d7e2b35" />
-
-**Song dropdown (full dataset)**
-
-<img src="screenshots/dropdown.png" alt="Song dropdown" width="90%">
-
-<!-- ### ADD SCREENSHOT HERE: screenshots/search.png (search box with the autocomplete suggestions open) ### -->
-
-**Search with autocomplete**
-
-<img src="screenshots/search.png" alt="Search autocomplete" width="90%">
-
-<!-- ### ADD SCREENSHOT HERE: screenshots/recommendations.png (recommendation cards with covers and similarity bars) ### -->
-<img width="1535" height="862" alt="image" src="https://github.com/user-attachments/assets/9bea86db-bec0-4878-9e20-ee36b33c651a" />
-
-**Recommendations with cover art and similarity scores**
-
-<img src="screenshots/recommendations.png" alt="Recommendations" width="90%">
-
-<!-- ### ADD SCREENSHOT HERE: screenshots/mobile.png (the website on a phone, optional, delete this block if you don't have it) ### -->
-**Mobile view**
-
-<img src="screenshots/mobile.png" alt="Mobile view" width="300">
-
-<!-- ### OPTIONAL: ADD A SCREEN-RECORDING GIF HERE: screenshots/demo.gif (delete these 2 lines if you don't have one) ### -->
-
-
 
 **Demo**
 
