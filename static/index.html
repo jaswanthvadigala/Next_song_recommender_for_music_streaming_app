@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Next Song · Lyrics-based recommender</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="bg-glow" id="bgGlow"></div>
+
+  <header class="topbar">
+    <div class="brand"><span class="logo">♫</span><span>Next<b>Song</b></span></div>
+    <div class="search">
+      <svg viewBox="0 0 24 24" class="s-ico">
+        <path d="M10 4a6 6 0 104.5 10l5 5 1.5-1.5-5-5A6 6 0 0010 4zm0 2a4 4 0 110 8 4 4 0 010-8z" />
+      </svg>
+      <input id="q" type="text" autocomplete="off" placeholder="Search a song or artist…" aria-label="Search songs">
+      <div id="suggest" class="suggest" hidden></div>
+    </div>
+
+    <select id="songSelect" class="song-select" aria-label="Choose a song from the full list">
+      <option value="">Loading songs…</option>
+    </select>
+
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <main>
+    <!-- Landing: shown until a song is selected -->
+    <section id="landing">
+      <div class="hero-text">
+        <h1>Find your <span class="grad">next song</span></h1>
+        <p>Pick any track and we'll find songs with the most similar lyrics, using TF-IDF and cosine similarity.</p>
+      </div>
+      <div class="section-head">
+        <h2>Try one of these</h2>
+        <button class="ghost" id="shuffle">↻ Shuffle</button>
+      </div>
+      <div class="grid" id="randomGrid"></div>
+    </section>
+
+    <!-- Result view -->
+    <section id="result" hidden>
+      <div class="now" id="now">
+        <div class="now-cover" id="nowCover"></div>
+        <div class="now-info">
+          <span class="chip">Selected song</span>
+          <h1 id="nowTitle"></h1>
+          <h3 id="nowArtist"></h3>
+          <div class="lyrics-wrap">
+            <div class="lyrics" id="nowLyrics"></div>
+          </div>
+          <button class="ghost" id="toggleLyrics">Show more lyrics</button>
+        </div>
+      </div>
+
+      <div class="section-head">
+        <h2>Recommended for you</h2>
+        <div class="controls">
+          <label class="switch"><input type="checkbox" id="noSameArtist"><span></span>Hide same artist</label>
+          <select id="topN" aria-label="Number of recommendations">
+            <option value="6">6 songs</option>
+            <option value="9">9 songs</option>
+            <option value="12">12 songs</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid" id="recGrid"></div>
+
+      <div id="historyWrap" hidden>
+        <div class="section-head">
+          <h2>Your trail</h2><button class="ghost" id="clearHist">Clear</button>
+        </div>
+        <div class="trail" id="trail"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Lyrics-based recommender · Flask + scikit-learn · Cover art via the iTunes Search API</footer>
+  <script src="app.js"></script>
+</body>
+
+</html>
