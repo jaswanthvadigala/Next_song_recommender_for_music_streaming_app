@@ -1,4 +1,6 @@
-<!-- ### ADD BANNER IMAGE HERE: a wide image (about 1200x400) saved as screenshots/banner.png, or delete the next 3 lines if you don't have one ### -->
+<img width="1509" height="863" alt="image" src="https://github.com/user-attachments/assets/a4c95277-d695-4c2b-89e2-dc0427b405f2" /><img width="1509" height="863" alt="image" src="https://github.com/user-attachments/assets/6af1964e-42ae-41fa-9082-d4e7f679c68b" /><!-- ### ADD BANNER IMAGE HERE: a wide image (about 1200x400) saved as screenshots/banner.png, or delete the next 3 lines if you don't have one ### -->
+<img width="1521" height="862" alt="image" src="https://github.com/user-attachments/assets/f2b12d9b-2fd7-488c-b847-942daee59a4d" />
+
 <p align="center">
   <img src="screenshots/banner.png" alt="Next Song Recommender banner" width="100%">
 </p>
@@ -20,7 +22,7 @@
 
 <!-- ### PASTE YOUR VERCEL LINK HERE: replace https://your-project.vercel.app in BOTH places below with your deployed website link ### -->
 <p align="center">
-  <a href="https://your-project.vercel.app"><b>🚀 Live Demo</b></a>
+  <a href="https://next-song-recommender-for-music-str.vercel.app/"><b>🚀 Live Demo</b></a>
   &nbsp;·&nbsp;
   <a href="#getting-started"><b>⚙️ Run Locally</b></a>
   &nbsp;·&nbsp;
@@ -28,32 +30,14 @@
 </p>
 
 <!-- ### ADD MAIN SCREENSHOT HERE: screenshots/home.png (the page showing the selected song and its recommendations) ### -->
+<img width="1535" height="862" alt="image" src="https://github.com/user-attachments/assets/a6d2a159-a7d6-49e7-a914-a4af3cb085be" />
+
 <p align="center">
   <img src="screenshots/home.png" alt="Next Song Recommender screenshot" width="90%">
 </p>
 
 ---
 
-## 📑 Table of Contents
-
-- [About the Project](#-about-the-project)
-- [Live Demo](#-live-demo)
-- [Features](#-features)
-- [Screenshots](#-screenshots)
-- [Tech Stack](#-tech-stack)
-- [How It Works](#-how-it-works)
-- [Project Structure](#-project-structure)
-- [Getting Started](#getting-started)
-- [Usage](#-usage)
-- [API Reference](#api-reference)
-- [Dataset](#-dataset)
-- [Limitations](#-limitations)
-- [Roadmap](#-roadmap)
-- [Contributing](#-contributing)
-- [License](#-license)
-- [Author](#-author)
-
----
 
 ## 📖 About the Project
 
@@ -68,7 +52,7 @@ The recommendation model was developed in a Jupyter notebook (TF-IDF vectorizati
 ## 🚀 Live Demo
 
 <!-- ### PASTE YOUR VERCEL LINK HERE AGAIN (replace the URL in the line below) ### -->
-👉 **[https://your-project.vercel.app](https://your-project.vercel.app)**
+👉 **[https://your-project.vercel.app](https://next-song-recommender-for-music-str.vercel.app/)**
 
 ---
 
@@ -76,7 +60,6 @@ The recommendation model was developed in a Jupyter notebook (TF-IDF vectorizati
 
 - 🎯 **Lyrics-based recommendations** using TF-IDF and cosine similarity
 - 📋 **Dropdown with the full dataset**: choose any of the 3,153 songs
-- 🔎 **Live search with autocomplete** and keyboard navigation (↑ ↓ Enter Esc)
 - 🖼️ **Album cover art** for the selected song and every recommendation
 - 📊 **Similarity score** displayed on every recommended song
 - 🎛️ **Controls**: choose 6, 9 or 12 recommendations, and optionally hide songs by the same artist
@@ -89,21 +72,28 @@ The recommendation model was developed in a Jupyter notebook (TF-IDF vectorizati
 ## 📸 Screenshots
 
 <!-- ### ADD SCREENSHOT HERE: screenshots/landing.png (landing page with the random songs grid) ### -->
+<img width="1510" height="862" alt="image" src="https://github.com/user-attachments/assets/eeb0cc14-ff4c-443a-b8f6-2f1767bb6d5f" />
+
 **Landing page**
 
 <img src="screenshots/landing.png" alt="Landing page" width="90%">
 
 <!-- ### ADD SCREENSHOT HERE: screenshots/dropdown.png (the song dropdown opened) ### -->
+<img width="1509" height="863" alt="image" src="https://github.com/user-attachments/assets/f5af3555-51d5-4fae-a97e-f86e9d7e2b35" />
+
 **Song dropdown (full dataset)**
 
 <img src="screenshots/dropdown.png" alt="Song dropdown" width="90%">
 
 <!-- ### ADD SCREENSHOT HERE: screenshots/search.png (search box with the autocomplete suggestions open) ### -->
+
 **Search with autocomplete**
 
 <img src="screenshots/search.png" alt="Search autocomplete" width="90%">
 
 <!-- ### ADD SCREENSHOT HERE: screenshots/recommendations.png (recommendation cards with covers and similarity bars) ### -->
+<img width="1535" height="862" alt="image" src="https://github.com/user-attachments/assets/9bea86db-bec0-4878-9e20-ee36b33c651a" />
+
 **Recommendations with cover art and similarity scores**
 
 <img src="screenshots/recommendations.png" alt="Recommendations" width="90%">
@@ -114,6 +104,9 @@ The recommendation model was developed in a Jupyter notebook (TF-IDF vectorizati
 <img src="screenshots/mobile.png" alt="Mobile view" width="300">
 
 <!-- ### OPTIONAL: ADD A SCREEN-RECORDING GIF HERE: screenshots/demo.gif (delete these 2 lines if you don't have one) ### -->
+
+
+
 **Demo**
 
 <img src="screenshots/demo.gif" alt="Demo" width="90%">
@@ -126,8 +119,6 @@ The recommendation model was developed in a Jupyter notebook (TF-IDF vectorizati
 |---|---|
 | **Machine learning** | scikit-learn (TF-IDF), cosine similarity, pandas, NumPy, SciPy |
 | **Backend** | Python 3.10+, Flask |
-| **Frontend** | HTML5, CSS3, vanilla JavaScript (fetch API) |
-| **Cover art** | iTunes Search API (free, no API key required) |
 | **Deployment** | Vercel |
 
 ---
@@ -175,13 +166,6 @@ next-song-recommender/
 
 <a id="getting-started"></a>
 
-## ⚙️ Getting Started
-
-### Prerequisites
-
-- Python **3.10 or newer**
-- `pip`
-- An internet connection (for album cover art)
 
 ### Installation
 
@@ -189,21 +173,9 @@ next-song-recommender/
 
 <!-- ### REPLACE <your-username> AND <your-repo> WITH YOUR GITHUB USERNAME AND REPOSITORY NAME ### -->
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/jaswanthvadigala/Next_song_recommender_for_music_streaming_app
 ```
 
-**2. (Recommended) Create a virtual environment**
-
-```bash
-python -m venv venv
-
-# macOS / Linux
-source venv/bin/activate
-
-# Windows
-venv\Scripts\activate
-```
 
 **3. Install dependencies**
 
@@ -244,9 +216,6 @@ http://127.0.0.1:5000
 | `GET` | `/api/songs` | All songs `[id, title, artist]`, sorted A–Z (used by the dropdown) |
 | `GET` | `/api/search?q=<text>&limit=8` | Autocomplete search by song or artist |
 | `GET` | `/api/random?n=12` | Random songs for the landing page |
-| `GET` | `/api/recommend/<id>?n=6&exclude_same_artist=false` | Selected song plus its top-N similar songs with scores |
-| `GET` | `/api/covers?ids=1,2,3` | Album cover URLs (cached) |
-| `GET` | `/api/stats` | Number of songs and artists |
 
 **Example**
 
@@ -294,32 +263,12 @@ Source: *add dataset link here*
 
 ---
 
-## 🤝 Contributing
-
-Contributions are welcome.
-
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/your-feature`
-3. Commit your changes: `git commit -m "Add your feature"`
-4. Push the branch: `git push origin feature/your-feature`
-5. Open a Pull Request
-
----
 
 ## 📄 License
 
 Distributed under the MIT License. See `LICENSE` for details.
 
 ---
-
-## 👤 Author
-
-<!-- ### REPLACE WITH YOUR NAME AND LINKS (delete any link you don't want) ### -->
-**Your Name**
-
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [your-linkedin](https://www.linkedin.com/in/your-linkedin)
-- Email: your.email@example.com
 
 ---
 
